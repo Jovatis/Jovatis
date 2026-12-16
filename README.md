@@ -18,7 +18,7 @@ I also use **AI agents** to explore ideas, experiment faster, and build projects
 
 ### 🌍 Languages
 
-<img width="70" height="60" alt="French" src="https://github.com/user-attachments/assets/66eee065-8cfd-41da-b075-e657ba796d04" />
+<img width="70" height="60" alt="French" src="https://github.com/user-attachments/assets/15770761-44ed-4bd2-b952-395738ea9b7c" />
   <img width="70" height="60" alt="English" src="https://github.com/user-attachments/assets/9a9623c2-0b4f-4127-a5a2-a45bf27ecc12" />
 
 ---
