@@ -4,7 +4,6 @@
 I'm 17 years old and currently studying **Cybersecurity, Computer Networks and Electronics** in France 🇫🇷.
 
 I'm interested in:
-- 💻 Vibecoding 
 - 🔐 Cybersecurity
 - 🌐 Networking
 - ⚙️ Systems & how things work behind the scenes
