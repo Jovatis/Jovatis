@@ -1,4 +1,4 @@
-## 👋 Hi, I'm Jovatis [<img width="20" height="20" alt="logojv2" src="https://github.com/user-attachments/assets/1af0a5ec-3c22-4365-beba-84992c205b6b" />](https://jovatis.github.io/)
+## 👋 Hi, I'm Jovatis [<img width="20" height="20" alt="JOVATIS LOGO" src="https://github.com/user-attachments/assets/f426f562-7dbd-4bcd-97f0-c3164de6d88a" />](https://jovatis.github.io/)
 
 
 I'm 17 years old and currently studying **Cybersecurity, Computer Networks and Electronics** in France 🇫🇷.
